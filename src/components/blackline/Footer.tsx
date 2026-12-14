@@ -8,7 +8,7 @@ export function Footer() {
       <div className="mx-auto max-w-6xl px-5 md:px-8">
         <div className="flex flex-col items-center gap-6 text-center md:flex-row md:items-start md:justify-between md:text-left">
           <div className="flex flex-col items-center gap-3 md:items-start">
-            <Logo />
+            <Logo size="lg" />
             <p className="text-xs text-muted-foreground">
               Agência de marketing para estúdios de tatuagem
             </p>
